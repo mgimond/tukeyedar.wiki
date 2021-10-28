@@ -1,6 +1,6 @@
 Updating README: 
 * `devtools::build_readme()` 
-* `pkgdown::site()` 
+* `pkgdown::build_site()` 
 * This may require that images created in root folder be copied to `docs/`
 
 On Linux, run check on tarball and not directory (tarball can be created in RStudio)
