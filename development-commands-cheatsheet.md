@@ -12,6 +12,9 @@ Updating function documents:
 Adding vignette
 * `pkgdown::build_articles()`
 
+Updating NEWS
+* pkgdown::build_news()
+
 On Linux, run check on tarball and not directory (tarball can be created in RStudio)
 * `R CMD check tukeyedar_0.1.0.tar.gz`
 
