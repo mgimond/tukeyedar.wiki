@@ -1,11 +1,16 @@
-Updating README: 
+Updating README.Rmd: 
 * `devtools::build_readme()` 
 * `pkgdown::build_site()` 
 * This may require that images created in root folder be copied to `docs/`
 
+NOTE: for now there is just one image size setting for all readme and reference pages defined in _pkgdown.yml
+
 Updating function documents:
 * `devtools::document()` 
 * `pkgdown::build_site()` 
+
+Adding vignette
+* `pkgdown::build_articles()`
 
 On Linux, run check on tarball and not directory (tarball can be created in RStudio)
 * `R CMD check tukeyedar_0.1.0.tar.gz`
