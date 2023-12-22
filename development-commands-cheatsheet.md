@@ -1,3 +1,7 @@
+Anytime a change is made to a function, be sure to re-build the package and reload all before updating site pages:
+* `devtools::build()`
+* `devtools::load_all(".")`
+
 Updating README.Rmd: 
 * `devtools::build_readme()` 
 * `pkgdown::build_site()` 
@@ -8,6 +12,10 @@ NOTE: for now there is just one image size setting for all readme and reference 
 Updating function documents:
 * `devtools::document()` 
 * `pkgdown::build_site()` 
+
+Updating functions:
+b
+
 
 Adding vignette
 * `pkgdown::build_articles()`
