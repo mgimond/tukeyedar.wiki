@@ -13,10 +13,6 @@ Updating function documents:
 * `devtools::document()` 
 * `pkgdown::build_site()` 
 
-Updating functions:
-b
-
-
 Adding vignette
 * `pkgdown::build_articles()`
 
@@ -29,4 +25,5 @@ On Linux, run check on tarball and not directory (tarball can be created in RStu
 View PDF document from manual pages (this creates a temporary file):
 * `R CMD Rd2pdf tukeyedar` (run at folder level above tukeyedar folder)
 
-
+If doc pages on GitHub don't render properly:
+* Check that the doc/ folder was not added to the .gitignore file (happened when running pkgdown commands)
