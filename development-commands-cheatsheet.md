@@ -17,7 +17,10 @@ Adding vignette
 * `pkgdown::build_articles()`
 
 Updating NEWS
-* pkgdown::build_news()
+* `pkgdown::build_news()`
+
+Updating version:
+* `usethis::use_version()`
 
 On Linux, run check on tarball and not directory (tarball can be created in RStudio)
 * `R CMD check tukeyedar_0.1.0.tar.gz`
