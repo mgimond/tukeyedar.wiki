@@ -1,5 +1,6 @@
-Anytime a change is made to a function, be sure to re-build the package and reload all before updating site pages:
+Anytime a change is made to a function, be sure to re-build the package and reload all before updating site pages (You might also want to unload the package in the R session).
 * `devtools::build()`
+* `devtools::check()`
 * `devtools::load_all(".")`
 
 If the package version is to be updated (e.g. ver 0.2.4), make the change in the `DESCRIPTION` file. Note that this can also be done with `usethis::use_version()` (see below)
