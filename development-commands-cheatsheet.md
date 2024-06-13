@@ -2,6 +2,8 @@ Anytime a change is made to a function, be sure to re-build the package and relo
 * `devtools::build()`
 * `devtools::load_all(".")`
 
+If the package version is to be updated (e.g. ver 0.2.4), make the change in the `DESCRIPTION` file.
+
 Updating README.Rmd: 
 * `devtools::build_readme()` 
 * `pkgdown::build_site()` 
