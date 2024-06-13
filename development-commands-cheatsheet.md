@@ -2,7 +2,7 @@ Anytime a change is made to a function, be sure to re-build the package and relo
 * `devtools::build()`
 * `devtools::load_all(".")`
 
-If the package version is to be updated (e.g. ver 0.2.4), make the change in the `DESCRIPTION` file.
+If the package version is to be updated (e.g. ver 0.2.4), make the change in the `DESCRIPTION` file. Note that this can also be done with `usethis::use_version()` (see below)
 
 Updating README.Rmd: 
 * `devtools::build_readme()` 
@@ -21,7 +21,7 @@ Adding vignette
 Updating NEWS
 * `pkgdown::build_news()`
 
-Updating version:
+Updating version (not needed if manually changed in DESCRIPTION)
 * `usethis::use_version()`
 
 On Linux, run check on tarball and not directory (tarball can be created in RStudio)
