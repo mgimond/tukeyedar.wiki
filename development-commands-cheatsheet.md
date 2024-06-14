@@ -13,8 +13,9 @@ Updating README.Rmd:
 NOTE: for now there is just one image size setting for all readme and reference pages defined in _pkgdown.yml
 
 Updating function documents:
+* `devtools::check()` 
 * `devtools::document()` 
-* `pkgdown::build_site()` 
+* `pkgdown::build_reference()` 
 
 Adding vignette
 * `pkgdown::build_articles()`
